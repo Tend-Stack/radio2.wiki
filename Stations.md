@@ -7,3 +7,10 @@ To be listed, the manifest must validate (`radio2 validate https://your-station.
 | _None listed yet._ | | | | |
 
 The [example manifests](https://radio2.org/examples/) use made-up stations and `example` domains; they are for documentation only.
+
+## See also
+
+- [[radio2 command line tool]]
+- [[Verification and ownership]]
+- [[Discovery]]
+- [[Implementations]]
