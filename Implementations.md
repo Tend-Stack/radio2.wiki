@@ -10,7 +10,7 @@ Maintained in this repository, MIT licensed.
 | --- | --- | --- | --- |
 | [`manifest`](https://github.com/Tend-Stack/radio2/tree/main/manifest) (Go) | Library | 0.2.4-draft | Parses and validates manifests, events and schedules against the schemas and the rules a schema cannot express; normalises defaults. |
 | [`discover`](https://github.com/Tend-Stack/radio2/tree/main/discover) (Go) | Library | 0.2.4-draft | Finds a manifest from a homepage or a stream URL, applies the section 4 verification rule and the section 10.2 limits. |
-| [`radio2`](https://github.com/Tend-Stack/radio2/tree/main/cmd/radio2) | Command line tool | 0.2.4-draft | `radio2 validate <file or url>` and `radio2 discover <homepage or stream url>`. Install with `go install github.com/Tend-Stack/radio2/cmd/radio2@latest`. |
+| [`radio2`](https://github.com/Tend-Stack/radio2/tree/main/cmd/radio2) | Command line tool | 0.2.4-draft | `radio2 validate <file or url>` and `radio2 discover <homepage or stream url>`. Install with `go install github.com/Tend-Stack/radio2/cmd/radio2@latest` or download a binary for Linux, macOS or Windows from [Releases](https://github.com/Tend-Stack/radio2/releases). |
 | [Create a manifest](https://radio2.org/create/) | Web tool | 0.2.4-draft | Builds a manifest in the browser and checks it with the reference validator compiled to WebAssembly. Nothing is uploaded. |
 
 ## Publishers

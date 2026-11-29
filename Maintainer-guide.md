@@ -44,6 +44,21 @@ author: Optional name
 
 `draft: true` keeps a post out of the site and the feed. The post appears at `https://radio2.org/blog/<slug>/` and in the [Atom feed](https://radio2.org/blog/feed.xml) after the next push. A missing title or a malformed date stops the build. Details are in [site/README.md](https://github.com/Tend-Stack/radio2/blob/main/site/README.md).
 
+## Releases
+
+Tag each specification draft with its version (`v0.2.4-draft`) and push the tag; the `release` workflow tests, builds the `radio2` binaries, writes `SHA256SUMS`, attests build provenance and publishes the release with notes taken from `CHANGES-FROM-DRAFT.md`. Before tagging, add the changes section and update `CITATION.cff`. Full steps: [RELEASING.md](https://github.com/Tend-Stack/radio2/blob/main/RELEASING.md). After a release, the Go proxy and [pkg.go.dev](https://pkg.go.dev/github.com/Tend-Stack/radio2) pick up the new version.
+
+## Keeping the wiki in step
+
+The articles explain the specification; they are not normative, but readers rely on them. When a pull request changes a normative rule or a number (a limit, a length, a member name), update the matching articles in the same week. The pull request template has a checkbox for this.
+
+## Search, trust and archives
+
+- radio2.org publishes `sitemap.xml`, `robots.txt` and a canonical URL on every page.
+- [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Tend-Stack/radio2) checks the repository's security practices weekly and on every push to `main`; its score is the badge in the README.
+- CodeQL, secret scanning with push protection, Dependabot and private vulnerability reporting are on.
+- [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Tend-Stack/radio2) keeps a permanent copy of the repository and of this wiki.
+
 ## Issues and labels
 
 | Label | Use |

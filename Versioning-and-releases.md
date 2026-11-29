@@ -7,7 +7,7 @@ _This article explains part of Radio 2.0 in plain words. It is not normative: wh
 | **Current version** | 0.2.4-draft |
 | **Manifest value** | `"specVersion": "0.2"` |
 | **Schema base URL** | `https://radio2.org/schema/v0.2/` |
-| **Releases** | No packaged releases yet |
+| **Releases** | [v0.2.4-draft](https://github.com/Tend-Stack/radio2/releases/tag/v0.2.4-draft) (pre-release), with command line binaries for Linux, macOS and Windows |
 | **Supported** | Only the `main` branch while the version starts with `0.` |
 
 ## What the numbers mean
@@ -33,7 +33,9 @@ The split in the specification is what lets later minor versions work: a consume
 
 ## Releases
 
-Nothing is packaged. The Go library and tool are installed from the repository with `go install`, as on [[radio2 command line tool]]. The names in the specification (media type, link relation and well-known name) are provisional; see [[Open questions]].
+Each draft of the specification is tagged in Git with its version, for example `v0.2.4-draft`. The tag is valid SemVer, so Go modules accept it, and `go install github.com/Tend-Stack/radio2/cmd/radio2@latest` installs the newest draft. Pushing a tag runs the release workflow: it tests the code, builds the `radio2` tool for Linux, macOS and Windows (amd64 and arm64), publishes the archives with a `SHA256SUMS` file and build provenance, and uses the matching section of `CHANGES-FROM-DRAFT.md` as the release notes. Drafts are marked as pre-releases. All releases are on the [releases page](https://github.com/Tend-Stack/radio2/releases); the steps for maintainers are in [RELEASING.md](https://github.com/Tend-Stack/radio2/blob/main/RELEASING.md).
+
+Copies of the repository and this wiki are kept by [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Tend-Stack/radio2), the long-term archive of public source code. The names in the specification (media type, link relation and well-known name) are provisional; see [[Open questions]].
 
 ## Where changes are listed
 

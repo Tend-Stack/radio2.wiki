@@ -8,7 +8,7 @@ _This article explains part of Radio 2.0 in plain words. It is not normative: wh
 | **Packages** | `manifest`, `discover`, `schema`, and the command `cmd/radio2` |
 | **Spec version** | 0.2.4-draft |
 | **Language** | Go, pure Go, no cgo |
-| **Releases** | None packaged yet |
+| **Releases** | [v0.2.4-draft](https://github.com/Tend-Stack/radio2/releases/tag/v0.2.4-draft) and later on the [releases page](https://github.com/Tend-Stack/radio2/releases) |
 | **Status** | Draft |
 
 ## Packages

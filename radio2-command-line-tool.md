@@ -8,13 +8,24 @@ _This article explains part of Radio 2.0 in plain words. It is not normative: wh
 | **Commands** | `radio2 validate`, `radio2 discover` |
 | **Exit codes** | 0 pass, 1 fail, 2 usage or network error |
 | **Source** | `cmd/radio2/main.go` |
-| **Status** | Draft; no packaged releases |
+| **Status** | Draft; released as [v0.2.4-draft](https://github.com/Tend-Stack/radio2/releases/tag/v0.2.4-draft) |
+
+## Install
+
+With Go:
+
+```
+go install github.com/Tend-Stack/radio2/cmd/radio2@latest
+```
+
+Without Go, download the archive for your system from the [releases page](https://github.com/Tend-Stack/radio2/releases), check it against `SHA256SUMS`, and optionally verify how it was built with `gh attestation verify <archive> --repo Tend-Stack/radio2`. `radio2 version` prints the tool version and the specification version it implements, for example `radio2 v0.2.4-draft (spec 0.2)`.
 
 ## Usage
 
 ```
 radio2 validate [-dev] [-type manifest|event|schedule] <file|url>
 radio2 discover [-dev] <homepage-or-stream-url>
+radio2 version
 ```
 
 `validate` takes a file or an `https` URL. By default it checks a manifest; `-type event` and `-type schedule` check the other documents. `-dev` selects the development tier, which allows `http` for development hosts. URLs are fetched with the section 10.2 limits.
