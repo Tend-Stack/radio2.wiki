@@ -1,6 +1,8 @@
 Welcome to the Radio 2.0 wiki.
 
-**Radio 2.0 is an open standard for live internet radio: a station publishes one JSON file, the manifest, and players and directories use it to find the station, show what is playing and keep following it when its streams move.** This wiki explains the standard in plain words, one article per topic, and also keeps the lists that change often: implementations, stations and project notes.
+**Radio 2.0 is a small open standard for live internet radio that fixes a big problem.** Every radio app and directory keeps its own copy of every station, and plenty of those copies are wrong; when a station moves its stream, its listings break one at a time. With Radio 2.0 a station publishes one JSON file, the manifest, and players and directories use it to find the station, show what is playing and keep following it when its streams move.
+
+This wiki explains the standard in plain words, one article per topic, and also keeps the lists that change often: implementations, stations and project notes.
 
 The wiki is a guide, not the standard. The normative text is the [specification](https://radio2.org/specification/) on radio2.org, and where an article differs from it, the specification is right.
 
